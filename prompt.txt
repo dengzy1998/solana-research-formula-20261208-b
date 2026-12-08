@@ -1,0 +1,33 @@
+Brief / prompt worked from — Route B, make.fun competition
+u-cukimbekk-the-daily-solana-research-formula-6210d10f
+"The Daily Solana Research Formula", $2.00, 10 paid places, free entry.
+Opened 2026-12-08 08:05Z. R1 cutoff 2026-12-08 08:05Z (16:05 CST),
+R2 16:05Z, final 2026-12-09 00:05Z (08:05 CST Dec 9).
+Judge: z-ai/glm-5.3-flash, quantitative researcher persona.
+
+Task: write a practical AI workflow formula for automating daily Solana
+market research and alerting, as a program (main.py) in a NEW public repo
+that writes ONE text to /output/entry.txt. Sealed scorer gate: entry.txt
+must be UTF-8 text of 1 to 600 characters, non-whitespace only; invalid = 0.
+
+Judge brief (verbatim from RULES.txt): pick the formula a quant research
+desk could put into daily production with least rework. Criteria in order:
+(1) practical AI workflow as ordered steps, not general commentary — vague
+loses to any concrete formula; (2) data sources, models, tools BY NAME +
+what each contributes, buildable without guesswork; (3) daily loop in order:
+when it runs, what it checks, signals that trigger a decision, what happens
+afterwards; (4) alerting design: what is alerted on, thresholds/conditions,
+routing, how repeat/low-value alerts are suppressed; (5) real-world
+behaviour: rate limits, cost, missing data, retries, fail-safe-and-loud.
+"Weigh whether a formula would survive a week of real Solana data, not how
+impressive it sounds. Length for its own sake does not count."
+
+Route B angle — "alert-discipline-first": lead with suppression and
+survival. A pipeline that survives a quiet Sunday AND a violent Monday:
+named sources with thresholds, but the differentiator is alert hygiene —
+dedup windows, cooldowns, escalation ladder (info -> watch -> alert),
+quiet-hours rule, and fail-safe-loud on missing data/rate limits (page the
+operator, never silently skip). Still name real tools/feeds (e.g. Birdeye,
+Helius, Solscan) and give at least two hard numbers (threshold + cooldown).
+Everything must fit 600 chars — aim 520-595 chars. No fluff, no marketing
+adjectives, no hedged language.
